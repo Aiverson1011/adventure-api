@@ -1,0 +1,74 @@
+{
+  "activities": [
+    {
+      "id": 1,
+      "title": "Mountain Hike",
+      "category": "outdoors",
+      "difficulty": "medium",
+      "duration": "3 hours",
+      "location": "Glacier Trail",
+      "description": "A scenic hike with mountain views and forest paths.",
+      "image": "https://images.unsplash.com/photo-1551632811-561732d1e306"
+    },
+    {
+      "id": 2,
+      "title": "Coffee Tasting",
+      "category": "food",
+      "difficulty": "easy",
+      "duration": "1 hour",
+      "location": "Downtown Cafe",
+      "description": "Try different coffee roasts and learn about flavor notes.",
+      "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085"
+    },
+    {
+      "id": 3,
+      "title": "Kayaking",
+      "category": "outdoors",
+      "difficulty": "hard",
+      "duration": "4 hours",
+      "location": "Lake Point",
+      "description": "Paddle across the lake and explore quiet coves.",
+      "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+    },
+    {
+      "id": 4,
+      "title": "Museum Visit",
+      "category": "culture",
+      "difficulty": "easy",
+      "duration": "2 hours",
+      "location": "City Museum",
+      "description": "Explore local history, art, and rotating exhibits.",
+      "image": "https://images.unsplash.com/photo-1566127992631-137a642a90f4"
+    },
+    {
+      "id": 5,
+      "title": "Beginner Rock Climbing",
+      "category": "fitness",
+      "difficulty": "medium",
+      "duration": "2 hours",
+      "location": "North Wall Gym",
+      "description": "Learn basic climbing techniques with an instructor-led session.",
+      "image": "https://images.unsplash.com/photo-1522163182402-834f871fd851"
+    },
+    {
+      "id": 6,
+      "title": "Pottery Workshop",
+      "category": "creative",
+      "difficulty": "easy",
+      "duration": "90 minutes",
+      "location": "Clay Studio",
+      "description": "Create a small handmade pottery piece and learn basic wheel techniques.",
+      "image": "https://images.unsplash.com/photo-1493106819501-66d381c466f1"
+    }
+  ],
+  "featured": {
+    "id": 1,
+    "title": "Mountain Hike",
+    "category": "outdoors",
+    "difficulty": "medium",
+    "duration": "3 hours",
+    "location": "Glacier Trail",
+    "description": "A scenic hike with mountain views and forest paths.",
+    "image": "https://images.unsplash.com/photo-1551632811-561732d1e306"
+  }
+}
